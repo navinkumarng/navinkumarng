@@ -33,7 +33,7 @@
 </p>
 
 <p>
-<a href="https://github.com/navinkumarng/nhs-dashbord-addmision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-nhs-dark.svg"><img alt="NHS admissions analytics dashboard. Interactive dashboard of hospital admission trends, admission types and seasonal patterns from NHS open data." src="assets/work-nhs-light.svg" width="49%"></picture></a>
+<a href="https://navinkumarng.github.io/nhs-dashbord-addmision/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-nhs-dark.svg"><img alt="NHS admissions analytics dashboard. Interactive dashboard of hospital admission trends, admission types and seasonal patterns from NHS open data." src="assets/work-nhs-light.svg" width="49%"></picture></a>
 <a href="https://github.com/navinkumarng/survis-nlp-review"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-survis-dark.svg"><img alt="NLP literature review (SurVis). Interactive survey of NLP research, with papers classified by method, task and dataset for faceted filtering." src="assets/work-survis-light.svg" width="49%"></picture></a>
 </p>
 
